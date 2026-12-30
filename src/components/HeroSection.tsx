@@ -16,7 +16,7 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#FAFBFB] via-transparent to-[#FAFBFB]/40" />
       </div>
 
-      <div className="container-shell px-6 md:px-10 xl:px-16 relative z-10">
+      <div className="container-shell px-6 md:px-10 xl:px-16 relative z-10" data-reveal>
         <div className="grid grid-cols-1 xl:grid-cols-12 gap-12 xl:gap-8 items-end min-h-[calc(100svh-170px)]">
           <div className="xl:col-span-7 max-w-[820px]">
             <p className="eyebrow mb-8">Programmable Epigenetic Medicines</p>
@@ -158,3 +158,5 @@ export function HeroSection() {
     </section>
   );
 }
+
+

@@ -1,6 +1,7 @@
 ﻿import { useCallback, useState } from 'react';
 import { useReducedMotion } from './hooks/useReducedMotion';
 import { useSmoothScroll } from './hooks/useSmoothScroll';
+import { useReveal } from './hooks/useReveal';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { TargetTuningSection } from './components/TargetTuningSection';
@@ -13,6 +14,7 @@ import { RolesDrawer } from './components/RolesDrawer';
 export default function App() {
   const reduced = useReducedMotion();
   useSmoothScroll(!reduced);
+  useReveal(!reduced);
 
   const [partnerOpen, setPartnerOpen] = useState(false);
   const [rolesOpen, setRolesOpen] = useState(false);
@@ -44,3 +46,5 @@ export default function App() {
     </div>
   );
 }
+
+
